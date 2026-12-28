@@ -2,7 +2,15 @@
 
 Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc nhìn của một process engineer làm việc với SPC và IATF 16949. Mở bằng Google Chrome, không cần cài đặt.
 
-*A free demo tool for SPC charts and quality statistics, made by a process engineer. Videos are in Vietnamese.*
+*A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html), opens in Google Chrome. Videos are in Vietnamese.*
+
+## ⬇️ Tải app miễn phí
+### [Bấm vào đây để tải](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html)
+1. Tải file `SPC-Tracker-1file.html` về máy tính.
+2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
+3. Bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
+
+Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 06/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ## 🔊 Video có lồng tiếng Việt
 ### ▶️ [Bấm vào đây để xem video](https://hoangdaohuy.github.io/SPC-Tracker/)
@@ -23,10 +31,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 
 Mọi số liệu, tên người, tên máy trong video và ảnh là giả định.
 
-## Muốn dùng thử?
-Bình luận "thử" kèm loại báo cáo bạn hay làm nhất dưới bài đăng trên [LinkedIn của tôi](https://www.linkedin.com/in/hoangdaohuy/), tôi sẽ gửi bản dùng thử.
-
 ## Lưu ý
 Đây là bản demo, còn nhiều thiếu sót. Tài liệu tham khảo lấy từ nguồn công khai, có dùng AI để tổng hợp và viết code. Hãy đối chiếu kết quả trước khi dùng để ra quyết định chất lượng. App chưa được tổ chức nào chứng nhận.
 
-© 2026 Hoàng Đào. Kho này chỉ có video và ảnh giới thiệu, không có mã nguồn.
+© 2026 Hoàng Đào. Miễn phí sử dụng; không sửa, bán hoặc phát tán lại, xem [LICENSE](LICENSE). Muốn chia sẻ, hãy gửi link trang này.
