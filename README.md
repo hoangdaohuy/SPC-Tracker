@@ -5,10 +5,10 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 *A free demo tool for SPC charts and quality statistics, made by a process engineer. Videos are in Vietnamese.*
 
 ## 🔊 Video có lồng tiếng Việt
-- ▶️ [Video giới thiệu, 2 phút 46 giây](video/gioi-thieu.mp4)
-- ▶️ [Hướng dẫn sử dụng từng bước, 3 phút 11 giây](video/huong-dan.mp4)
+### ▶️ [Bấm vào đây để xem video](https://hoangdaohuy.github.io/SPC-Tracker/)
 
-Nếu trình duyệt không phát được, bấm nút tải xuống (Download raw file) ở góc phải trang video.
+- Bản cho điện thoại: [giới thiệu 45 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu-dien-thoai.mp4), [hướng dẫn 1 phút 9 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan-dien-thoai.mp4)
+- Bản đầy đủ: [giới thiệu 2 phút 46 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu.mp4), [hướng dẫn 3 phút 11 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan.mp4)
 
 ## App làm được gì
 - Dán số liệu từ Excel là có biểu đồ: biểu đồ kiểm soát, Cpk, Cmk, Gage R&R, độ tin cậy, thiết kế thực nghiệm.
