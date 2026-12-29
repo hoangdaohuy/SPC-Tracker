@@ -24,6 +24,279 @@ Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến h�
 - Hỏi AI để được gợi ý biểu đồ (tùy chọn, dùng API key của bạn). App chỉ gửi tên cột, kiểu cột, số dòng và câu hỏi, không gửi số đo.
 - Số liệu được xử lý ngay trên máy bạn.
 
+## Danh sách đầy đủ: 181 đồ thị, báo cáo và phép phân tích
+Bấm vào từng nhóm để xem.
+
+<details><summary><b>Hay dùng</b> (13)</summary>
+
+- Cột
+- Đường (line)
+- Phân bố (histogram) + Cp/Cpk
+- Điểm + đường khớp (scatter + fit)
+- Kiểm định t hai mẫu
+- Hồi quy nhiều biến
+- Hộp (boxplot)
+- Pareto
+- Tròn (pie)
+- ANOVA một yếu tố
+- Biểu đồ kiểm soát I-MR
+- Báo cáo tổng hợp năng lực quá trình
+- Kiểm định khi bình phương (mối liên hệ)
+
+</details>
+<details><summary><b>Báo cáo một trang</b> (15)</summary>
+
+- Báo cáo release máy: Cm, Cmk, so các lần chạy
+- Báo cáo năng lực quá trình theo tháng: Cpk, Ppk
+- Tổng hợp năng lực nhiều đặc tính trên một trang
+- Báo cáo release đầu ca
+- Báo cáo năng lực thiết bị đo: Cg, Cgk
+- Báo cáo Gage R&amp;R (6 hình)
+- Báo cáo đánh giá người kiểm (OK / NG)
+- Báo cáo thử tuổi thọ (Weibull, so các thiết kế)
+- Báo cáo hiệu quả đào tạo (trước / sau)
+- Kết luận đạt / không đạt có tính sai số đo (vùng bảo vệ)
+- Chuỗi dung sai: xấu nhất so với thống kê (RSS)
+- Biểu đồ kiểm soát chấp nhận (dao mòn, đổi lô)
+- Báo cáo OEE: thời gian máy mất vào đâu
+- Độ ổn định thiết bị đo theo thời gian (cùng mẫu chuẩn)
+- Biểu đồ kiểm soát three-way (một lần lấy mẫu đo nhiều vị trí)
+
+</details>
+<details><summary><b>Dự án máy mới (ý tưởng → SOP)</b> (9)</summary>
+
+- Cần mấy máy? Tải máy và nhịp takt
+- So nhà thầu: chấm điểm có trọng số và điều kiện bắt buộc
+- FMEA: rủi ro nào sửa trước khi chốt thiết kế
+- Mô phỏng dây chuyền: điểm nghẽn, đệm, máy hỏng
+- Chạy thử nghiệm thu (FAT / SAT): dừng máy, MTBF, MTTR, sản lượng
+- Theo dõi yêu cầu qua các chặng: spec → FAT → SAT → release
+- Việc còn tồn trước khi release (punch list)
+- Thay phụ tùng sau bao lâu (chu kỳ bảo trì PM)
+- Tổng chi phí sở hữu (TCO): so các nhà thầu
+
+</details>
+<details><summary><b>Biểu đồ kiểm soát (SPC)</b> (9)</summary>
+
+- Biểu đồ Xbar-R / Xbar-S
+- Biểu đồ trung bình trượt (MA)
+- Biểu đồ kiểm soát định tính (thuộc tính) p / np / c / u
+- Biểu đồ EWMA
+- Biểu đồ kiểm soát loạt ngắn, lô nhỏ nhiều mã hàng (Z-MR / DNOM)
+- Biểu đồ tổng tích luỹ (CUSUM)
+- Phương án lấy mẫu chấp nhận (AQL / RQL, đường OC)
+- Biểu đồ diễn biến, run chart (kiểm tính ngẫu nhiên)
+- Biểu đồ xương cá (nhân quả)
+
+</details>
+<details><summary><b>Năng lực quá trình (Cp/Cpk, Pp/Ppk)</b> (9)</summary>
+
+- Năng lực quá trình cho số liệu không chuẩn (Box-Cox)
+- Đồ thị xác suất chuẩn (Q-Q) + Anderson-Darling
+- Năng lực, hiệu năng máy (Cm / Cmk)
+- Năng lực quá trình với biến đổi Johnson
+- Năng lực theo mức sigma (3σ–6σ), chọn phân bố
+- Năng lực theo tháng / kỳ (Cpk, Ppk, Cmk)
+- Năng lực khi có nhiều lô (lot / batch): bậc thang, giữa lô / trong lô
+- Phiếu xin nhân nhượng (concession) khi Cpk chưa đạt: nhóm xét, trưởng bộ phận duyệt
+- Báo cáo năng lực quá trình (Cp, Cpk, Pp, Ppk, PPM)
+
+</details>
+<details><summary><b>Phân tích hệ thống đo (MSA, Gage R&amp;R)</b> (7)</summary>
+
+- Nghiên cứu thiết bị đo loại 1, Type 1 (Cg / Cgk)
+- Gage R&amp;R (chéo, ANOVA)
+- Nghiên cứu thiết bị đo loại 3, Type 3 (nhiều mẫu đo lặp, không có người thao tác)
+- Gage R&amp;R lồng (đo phá huỷ)
+- Độ tuyến tính và độ chệch của thiết bị đo
+- Phân tích đồng thuận đánh giá thuộc tính
+- Biểu đồ multi-vari
+
+</details>
+<details><summary><b>Đo lường &amp; hiệu chuẩn</b> (5)</summary>
+
+- Ngân sách độ không đảm bảo đo (GUM)
+- Số En (phòng đo so chuẩn, có U)
+- Điểm z (thử nghiệm thành thạo liên phòng)
+- Đường cong hiệu chuẩn và suy ngược giá trị đo
+- Ngân sách độ không đảm bảo đo dạng bảng (GUM, có hệ số nhạy)
+
+</details>
+<details><summary><b>Kiểm định giả thuyết, ANOVA &amp; hồi quy</b> (23)</summary>
+
+- Kiểm định t một mẫu
+- Kiểm định t ghép cặp
+- Kiểm định phương sai bằng nhau
+- Kiểm định 1 hoặc 2 tỉ lệ
+- ANOVA hai yếu tố (có tương tác)
+- So nhóm bằng kiểm định phi tham số (Mann-Whitney / Kruskal-Wallis)
+- Wilcoxon hạng có dấu (một mẫu hoặc ghép cặp)
+- Lực kiểm định (power) và cỡ mẫu
+- Thống kê mô tả
+- Kiểm định phương sai một mẫu (khi bình phương)
+- Kiểm định khi bình phương độ phù hợp
+- Ma trận tương quan (Pearson / Spearman)
+- Máy tính xác suất
+- Khoảng dung sai thống kê (phân bố chuẩn)
+- Kiểm định ngoại lai (Grubbs)
+- ANOVA đo lặp (cùng đối tượng đo nhiều lần)
+- Phân tích hiệp phương sai, ANCOVA (so nhóm, đã hiệu chỉnh theo hiệp biến)
+- So trung bình từ số liệu tóm tắt (n, trung bình, SD)
+- ANOVA lồng nhau (B nằm trong A), kèm thành phần phương sai
+- Hồi quy logistic nhị phân
+- ANOVA tổng quát (cho phép không cân bằng)
+- Số liệu kèm đường cong tự nhập
+- Phân bố có đuôi Pareto
+
+</details>
+<details><summary><b>Thiết kế thực nghiệm / thí nghiệm (DOE)</b> (10)</summary>
+
+- Biểu đồ hiệu ứng chính (DOE)
+- Biểu đồ tương tác (DOE)
+- DOE: phân tích giai thừa 2 mức
+- DOE: tạo bảng thí nghiệm 2 mức
+- DOE: mặt đáp ứng (bậc hai)
+- DOE: tạo bảng mặt đáp ứng (CCD / Box-Behnken)
+- ANOVA kiểu chia ô, ô chính – ô phụ (split-plot)
+- DOE: tối ưu nhiều đáp ứng
+- Hỗn hợp: tạo bảng thiết kế mạng simplex (simplex lattice)
+- Hỗn hợp: phân tích (Scheffé bậc hai)
+
+</details>
+<details><summary><b>Độ tin cậy &amp; tuổi thọ (Weibull)</b> (6)</summary>
+
+- Phân tích Weibull (tuổi thọ, độ tin cậy)
+- Kế hoạch thử độ tin cậy (đạt/hỏng, cho phép tối đa k mẫu hỏng)
+- Tính hệ số gia tốc (Arrhenius / Peck / Coffin-Manson / luỹ thừa)
+- Thử tuổi thọ gia tốc (Arrhenius / luỹ thừa nghịch)
+- Kiểm định tuần tự theo tỉ số xác suất, SPRT (đạt/hỏng)
+- Weibayes (ít hoặc không có mẫu hỏng, biết trước β)
+
+</details>
+<details><summary><b>Phân bố xác suất</b> (8)</summary>
+
+- Khớp phân bố vào số liệu
+- So mọi phân bố (tìm khớp nhất)
+- Đường phân bố (không cần số liệu)
+- Mật độ hạt nhân (ksdensity)
+- CDF thực nghiệm
+- Hỗn hợp Gauss (1 biến)
+- Chuẩn / t hai biến
+- Mật độ copula
+
+</details>
+<details><summary><b>Đường</b> (5)</summary>
+
+- Bậc thang
+- Miền (xếp chồng)
+- Đường 3D
+- Đường tham số 3D
+- Đường ẩn f(x,y) = 0
+
+</details>
+<details><summary><b>Phân tán &amp; bong bóng</b> (8)</summary>
+
+- Phân tán 3D
+- Bong bóng
+- Bong bóng 3D
+- Biểu đồ bầy ong
+- Biểu đồ bầy ong 3D
+- Mật độ điểm theo ô (binned scatter)
+- Mẫu ô khác 0 (spy)
+- Phân tán theo nhóm
+
+</details>
+<details><summary><b>Phân bố dữ liệu</b> (14)</summary>
+
+- Histogram hai biến
+- Phân tán kèm histogram
+- Biểu đồ violin
+- Biểu đồ đám mây mưa
+- Biểu đồ vành khuyên
+- Đám mây chữ
+- Đám mây bong bóng
+- Bản đồ nhiệt
+- Toạ độ song song
+- Ma trận phân tán
+- Đường cong Andrews
+- Hình sao (glyph)
+- Biplot (PCA)
+- Biểu đồ biến thiên
+
+</details>
+<details><summary><b>Dữ liệu rời rạc</b> (6)</summary>
+
+- Cột ngang
+- Cột xếp chồng
+- Cột 3D
+- Cột ngang 3D
+- Biểu đồ que
+- Que 3D
+
+</details>
+<details><summary><b>Toạ độ cực</b> (6)</summary>
+
+- Đường cực
+- Phân tán cực
+- Bong bóng cực
+- Histogram cực
+- Biểu đồ la bàn
+- Hàm cực r(t)
+
+</details>
+<details><summary><b>Đường mức</b> (2)</summary>
+
+- Chỉ đường mức
+- Đường mức của hàm số
+
+</details>
+<details><summary><b>Trường vectơ</b> (3)</summary>
+
+- Trường mũi tên
+- Biểu đồ lông chim
+- Mũi tên 3D
+
+</details>
+<details><summary><b>Mặt &amp; lưới</b> (12)</summary>
+
+- Mặt kèm đường mức đáy
+- Mặt có chiếu sáng
+- Lưới
+- Lưới kèm đường mức đáy
+- Lưới có rèm
+- Thác nước
+- Dải ruy băng
+- Đường mức 3D
+- Màu giả (pcolor)
+- Mặt của hàm số
+- Lưới của hàm số
+- Mặt ẩn f(x,y,z) = 0
+
+</details>
+<details><summary><b>Khối &amp; dòng chảy</b> (4)</summary>
+
+- Biểu đồ hình nón
+- Ống dòng
+- Đường dòng (trường 2D)
+- Lát cắt khối
+
+</details>
+<details><summary><b>Ảnh &amp; chuyển động</b> (3)</summary>
+
+- Ma trận dạng ảnh
+- Sao chổi / đường động
+- Sao chổi 3D
+
+</details>
+<details><summary><b>Đồ thị khác</b> (4)</summary>
+
+- Đường mức (contour)
+- Mặt 3D (surf)
+- Phổ tần số (FFT)
+- Hàm số y = f(x)
+
+</details>
+
 ## Ảnh báo cáo mẫu
 | Năng lực quá trình | Gage R&R | Three-way |
 |---|---|---|
