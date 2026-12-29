@@ -10,13 +10,17 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
 3. Bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
 
-Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 06/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 07/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+
+![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
+
+*Số liệu trong ảnh là giả định.*
 
 ## 🔊 Video có lồng tiếng Việt
 ### ▶️ [Bấm vào đây để xem video](https://hoangdaohuy.github.io/SPC-Tracker/)
 
 - Bản cho điện thoại: [giới thiệu 45 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu-dien-thoai.mp4), [hướng dẫn 1 phút 9 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan-dien-thoai.mp4)
-- Bản đầy đủ: [giới thiệu 2 phút 46 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu.mp4), [hướng dẫn 3 phút 11 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan.mp4)
+- Bản đầy đủ: [giới thiệu 2 phút 57 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu.mp4), [hướng dẫn 3 phút 15 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan.mp4)
 
 ## App làm được gì
 - Dán số liệu từ Excel là có biểu đồ: biểu đồ kiểm soát, Cpk, Cmk, Gage R&R, độ tin cậy, thiết kế thực nghiệm.
