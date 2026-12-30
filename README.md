@@ -21,6 +21,7 @@ Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến h�
 
 - Bản cho điện thoại: [giới thiệu 45 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu-dien-thoai.mp4), [hướng dẫn 1 phút 9 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan-dien-thoai.mp4)
 - Bản đầy đủ: [giới thiệu 2 phút 57 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu.mp4), [hướng dẫn 3 phút 15 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan.mp4)
+- 9 tình huống thực tế của process engineer (từ mua máy đến release line): [xem 2 phút 23 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/9-tinh-huong.mp4)
 
 ## App làm được gì
 - Dán số liệu từ Excel là có biểu đồ: biểu đồ kiểm soát, Cpk, Cmk, Gage R&R, độ tin cậy, thiết kế thực nghiệm.
