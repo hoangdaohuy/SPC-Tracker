@@ -30,7 +30,7 @@ Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến h�
 - Số liệu được xử lý ngay trên máy bạn.
 
 ## Danh sách đầy đủ: 181 đồ thị, báo cáo và phép phân tích
-Bấm vào từng nhóm để xem.
+Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là gì — giới thiệu nhanh**](180-loai-chart-la-gi.md): mỗi nhóm dùng để làm gì.
 
 <details><summary><b>Hay dùng</b> (13)</summary>
 
