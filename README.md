@@ -35,10 +35,12 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 | Bộ kiểm có bắt được lỗi không? | Phán đúng **257/259** ở 12 hàm SPC cốt lõi: lọt 2/129 mã lỗi, báo oan 0/130 mã tốt |
 | Giao diện có dùng được không? | **238/238** việc của người dùng giả lập |
 
-**Còn yếu:** ngoài 12 hàm cốt lõi, bộ kiểm mới bắt 50/100 lỗi cố ý. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
+**Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.1.1 (31/12/2026), đang phát hành:** đọc đúng một cột số dùng dấu phẩy ("12,02"); báo cáo release đầu ca không còn bỏ sót chỗ hỏng từ thứ tư trở đi.
+**Bản 1.1.2 (31/12/2026), đang phát hành:** đọc được file máy đo, HMI có nhiều dòng thông tin phía trên bảng; file không đọc được thì báo rõ, không giữ kết quả cũ.
+
+**Bản 1.1.1:** đọc đúng một cột số dùng dấu phẩy ("12,02"); báo cáo release đầu ca không còn bỏ sót chỗ hỏng từ thứ tư trở đi.
 
 **Bản 1.2, đang kiểm thử, sắp phát hành:**
 - Trang bị tải lại đột ngột: bấm một nút để khôi phục số liệu đang làm. Số liệu chỉ nằm trong thẻ trình duyệt của bạn, đóng thẻ là hết.
