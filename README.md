@@ -42,6 +42,7 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 
 **Bản 1.2, đang kiểm thử, sắp phát hành:**
 - Trang bị tải lại đột ngột: bấm một nút để khôi phục số liệu đang làm. Số liệu chỉ nằm trong thẻ trình duyệt của bạn, đóng thẻ là hết.
+- File CSV từ màn hình máy (HMI) có hàng thiếu hoặc thừa ô: cảnh báo số có thể đã dồn sang sai cột, kèm số dòng.
 - Cảnh báo khi chọn nhầm: X và Y trùng cột, trung bình nằm ngoài LSL/USL, quên cột số lượng khi kiểm định khi bình phương, chọn sai cột đáp ứng.
 - "Điểm ngoài giới hạn" ghi rõ bao nhiêu điểm và là điểm số mấy.
 - Thông báo lỗi nêu tên cột và cách sửa.
