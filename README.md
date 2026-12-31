@@ -10,7 +10,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
 3. Bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
 
-Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 07/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 09/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
 
@@ -22,6 +22,29 @@ Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến h�
 - Bản cho điện thoại: [giới thiệu 45 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu-dien-thoai.mp4), [hướng dẫn 1 phút 9 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan-dien-thoai.mp4)
 - Bản đầy đủ: [giới thiệu 2 phút 57 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/gioi-thieu.mp4), [hướng dẫn 3 phút 15 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/huong-dan.mp4)
 - 9 tình huống thực tế của process engineer (từ mua máy đến release line): [xem 2 phút 23 giây](https://hoangdaohuy.github.io/SPC-Tracker/video/9-tinh-huong.mp4)
+
+## 🔬 Kiểm thử: MSA cho chính phần mềm
+Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test đã qua", tôi kiểm xem bộ test có bắt được lỗi không.
+
+![Một trang: MSA cho bộ kiểm thử của SPC Tracker](anh/msa-bo-kiem-thu.png)
+
+| Câu hỏi | Kết quả ngày 31/12/2026 |
+|---|---|
+| Đổi số liệu theo quy luật thì kết quả có đổi đúng không? | **11.610.404** phép so trên 360.000 bộ số khác nhau, sai 0 |
+| Tính có đúng không? | **37/39** giá trị NIST chứng nhận đúng từ 6 chữ số; 2 giá trị còn lại đúng khoảng 3 chữ số, ở bộ khó nhất |
+| Bộ kiểm có bắt được lỗi không? | Phán đúng **257/259** ở 12 hàm SPC cốt lõi: lọt 2/129 mã lỗi, báo oan 0/130 mã tốt |
+| Giao diện có dùng được không? | **238/238** việc của người dùng giả lập |
+
+**Còn yếu:** ngoài 12 hàm cốt lõi, bộ kiểm mới bắt 50/100 lỗi cố ý. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
+
+## 🆕 Có gì mới
+**Bản 1.1.1 (31/12/2026), đang phát hành:** đọc đúng một cột số dùng dấu phẩy ("12,02"); báo cáo release đầu ca không còn bỏ sót chỗ hỏng từ thứ tư trở đi.
+
+**Bản 1.2, đang kiểm thử, sắp phát hành:**
+- Trang bị tải lại đột ngột: bấm một nút để khôi phục số liệu đang làm. Số liệu chỉ nằm trong thẻ trình duyệt của bạn, đóng thẻ là hết.
+- Cảnh báo khi chọn nhầm: X và Y trùng cột, trung bình nằm ngoài LSL/USL, quên cột số lượng khi kiểm định khi bình phương, chọn sai cột đáp ứng.
+- "Điểm ngoài giới hạn" ghi rõ bao nhiêu điểm và là điểm số mấy.
+- Thông báo lỗi nêu tên cột và cách sửa.
 
 ## App làm được gì
 - Dán số liệu từ Excel là có biểu đồ: biểu đồ kiểm soát, Cpk, Cmk, Gage R&R, độ tin cậy, thiết kế thực nghiệm.
