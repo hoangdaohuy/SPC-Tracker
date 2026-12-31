@@ -40,7 +40,9 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.1.2 (31/12/2026), đang phát hành:** đọc được file máy đo, HMI có nhiều dòng thông tin phía trên bảng; file không đọc được thì báo rõ, không giữ kết quả cũ.
+**Bản 1.1.3 (31/12/2026), đang phát hành:** nhận đúng dòng tên cột của file máy đo có phần thông tin phía trên cũng 2 cột như bảng số. Bản cũ có thể vẽ nhầm cột số thứ tự.
+
+**Bản 1.1.2:** đọc được file máy đo, HMI có nhiều dòng thông tin phía trên bảng; file không đọc được thì báo rõ, không giữ kết quả cũ.
 
 **Bản 1.1.1:** đọc đúng một cột số dùng dấu phẩy ("12,02"); báo cáo release đầu ca không còn bỏ sót chỗ hỏng từ thứ tư trở đi.
 
