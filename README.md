@@ -10,6 +10,8 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
 3. Bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
 
+**Thích có bản cài đặt?** [Tải SPC-Tracker-Setup.exe](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (Windows, 3,7 MB): có biểu tượng trên màn hình, không cần quyền quản trị. File chưa có chữ ký số nên Windows có thể cảnh báo, khi đó bấm **More info**, rồi **Run anyway**.
+
 Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 09/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
