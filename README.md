@@ -113,6 +113,16 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
 | **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
 
+### Người làm và các AI cùng làm
+| Ai | Phần việc |
+|---|---|
+| **Hoàng Đào** ([@hoangdaohuy](https://github.com/hoangdaohuy)) | Tác giả: ý tưởng, kiến thức nhà máy, yêu cầu, duyệt từng bản và chịu trách nhiệm |
+| **Claude** (Anthropic) | Viết mã, viết bộ kiểm, sửa lỗi |
+| **Codex** (OpenAI) | Viết một phần mã, soát công thức |
+| **Antigravity** (Google) | Đóng vai người dùng bấm thử, tìm ra lỗi mà các AI khác bỏ sót |
+
+AI có thể sai, nên kết quả vẫn được đối chiếu với SciPy, ISO/TR 11462-3 và AIAG MSA 4 (xem mục Kiểm thử).
+
 Ý tưởng đang xét cho bản sau: xuất theo mẫu báo cáo của công ty (Long Võ), nhận số thẳng từ máy đo (Anthony Nguyen, Nguyễn Trung, Trương Thiên Đỉnh), cho AI agent dùng app (Nguyen Phuc).
 
 ## App làm được gì
