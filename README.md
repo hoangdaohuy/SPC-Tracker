@@ -40,7 +40,9 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.1.4 (01/01/2027), đang phát hành:** đọc đúng một cột số dấu phẩy ("117,4") nằm dưới phần thông tin máy có tab hoặc dấu chấm phẩy. Bản cũ tách mỗi số thành hai cột mà không báo.
+**Bản 1.1.5 (01/01/2027), đang phát hành:** sửa các chỗ ra số sai: một cột số có dấu ngăn hàng nghìn ("1,234.5") bị cắt đôi, số lớn dao động nhỏ hiện UCL/LCL giống nhau, chu kỳ máy quên thời gian đổi mã, gõ 0.9 thay cho 90%, Wilcoxon ghép cặp, báo động oan khi điểm nằm đúng đường trung bình. Phần lớn nhờ một bạn trên Facebook kiểm và gửi báo cáo. Nên cập nhật.
+
+**Bản 1.1.4:** đọc đúng một cột số dấu phẩy ("117,4") nằm dưới phần thông tin máy có tab hoặc dấu chấm phẩy. Bản cũ tách mỗi số thành hai cột mà không báo.
 
 **Bản 1.1.3:** nhận đúng dòng tên cột của file máy đo có phần thông tin phía trên cũng 2 cột như bảng số. Bản cũ có thể vẽ nhầm cột số thứ tự.
 
