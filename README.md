@@ -16,7 +16,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 
 **Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
 
-Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 09/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 11/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ## 🧭 Vì sao có nhiều bản?
 Cả bốn file tính giống hệt nhau, chỉ khác cách mở và cách dùng ở công ty.
@@ -63,7 +63,10 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.2.2 (01/01/2027), đang phát hành:**
+**Bản 1.2.3 (02/01/2027), đang phát hành:**
+- Sửa lỗi trên điện thoại: xem một số báo cáo rồi đổi sang bản đồ nhiệt, đường mức hoặc ma trận tương quan thì hình bị trắng. Cách tính không đổi.
+
+**Bản 1.2.2 (01/01/2027):**
 - **Báo cáo đánh giá người kiểm (OK/NG), nên xem lại nếu đã dùng:** với bảng 4 cột, app có thể tự chọn ngược cột "chấm" và cột "đáp án chuẩn", làm tỉ lệ bỏ sót và báo nhầm bị đổi chỗ. Nay app chọn theo tên cột và ghi rõ đáp án lấy từ cột nào.
 - **Tổng chi phí sở hữu (TCO), nên xem lại nếu đã ghi tiền thanh lý bằng số dương:** app hỏi lại đó là tiền thu về hay phải chi, không tự cộng vào chi phí.
 - **OEE:** ca thiếu số liệu thì app dừng lại và chỉ rõ dòng, không âm thầm bỏ cả ca.
