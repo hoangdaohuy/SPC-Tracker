@@ -1,5 +1,5 @@
 # Dành cho bộ phận IT · For IT and security reviewers
-SPC Tracker 1.2. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
+SPC Tracker 1.2.1. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
 
 ## Chọn bản nào
 | Ai dùng | File | Kết nối mạng |
