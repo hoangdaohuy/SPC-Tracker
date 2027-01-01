@@ -1,5 +1,5 @@
 # Dành cho bộ phận IT · For IT and security reviewers
-SPC Tracker 1.2.2. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
+SPC Tracker 1.2.3. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
 
 ## Chọn bản nào
 | Ai dùng | File | Kết nối mạng |
@@ -35,7 +35,7 @@ Cách tính và biểu đồ ở hai bản giống nhau. Bản Offline không c�
 - App được viết với trợ giúp của AI. Kiểm thử do tác giả tự làm.
 - Liên kết ra GitHub hoặc Gmail trong app vẫn mở trang web khi người dùng bấm vào.
 - CSP không bảo vệ khi chính file bị người khác sửa. Hãy tải từ trang phát hành, so SHA-256 và đặt ở thư mục chỉ đọc.
-- App dùng được đến hết 09/04/2027, sau đó cần tải bản mới.
+- App dùng được đến hết 11/04/2027, sau đó cần tải bản mới.
 
 *English summary: single static HTML file, no server, no account. Use `SPC-Tracker-Offline.html` on company machines: its Content-Security-Policy blocks all network requests and only hash-listed scripts can run. Not independently audited, not code-signed; verify the SHA-256 on the release page.*
 
