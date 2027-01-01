@@ -12,6 +12,8 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 
 **Thích có bản cài đặt?** [Tải SPC-Tracker-Setup.exe](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (Windows, 3,7 MB): có biểu tượng trên màn hình, không cần quyền quản trị. File chưa có chữ ký số nên Windows có thể cảnh báo, khi đó bấm **More info**, rồi **Run anyway**.
 
+**Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
+
 Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 09/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
@@ -30,17 +32,37 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 
 ![Một trang: MSA cho bộ kiểm thử của SPC Tracker](anh/msa-bo-kiem-thu.png)
 
-| Câu hỏi | Kết quả ngày 31/12/2026 |
+| Câu hỏi | Kết quả (31/12/2026 và 01/01/2027) |
 |---|---|
 | Đổi số liệu theo quy luật thì kết quả có đổi đúng không? | **11.610.404** phép so trên 360.000 bộ số khác nhau, sai 0 |
 | Tính có đúng không? | **37/39** giá trị NIST chứng nhận đúng từ 6 chữ số; 2 giá trị còn lại đúng khoảng 3 chữ số, ở bộ khó nhất |
 | Bộ kiểm có bắt được lỗi không? | Phán đúng **257/259** ở 12 hàm SPC cốt lõi: lọt 2/129 mã lỗi, báo oan 0/130 mã tốt |
+| Có khớp chuẩn bên ngoài không? | **134/136** mục so với 10 bộ số liệu tham chiếu ISO/TR 11462-3:2020; **14/14** giá trị ví dụ AIAG MSA 4 (Gage R&R, kappa, tuyến tính) |
+| Kiểm lại lần hai, số liệu khác và đáp số từ SciPy? | **27.489** giá trị trên 6.468 bảng mới, lệch 1, ở số lẻ thứ ba, do app cố ý làm tròn xuống khi Cpk sát ngưỡng (I-MR, Xbar-R, Cpk, t-test, ANOVA, Levene, Bartlett, Mann-Whitney, hồi quy, tương quan, Weibull, khi bình phương) |
+| Các chỉ số có mâu thuẫn nhau không? | 16 ràng buộc, **5.952** lượt kiểm, vi phạm 0. Ví dụ Cpk ≤ Cp, GRR² = EV² + AV², p < 0,05 khi khoảng tin cậy không chứa 0 |
+| Cố làm app vỡ thì sao? | 181 mục × 13 bảng xấu và 12 giá trị lạ ở mỗi ô nhập: sửa hết các chỗ hiện số vô nghĩa. Còn 2 mục vẽ hàm số chậm 4–10 giây khi gõ dải rất rộng (từ 99.999) |
 | Giao diện có dùng được không? | **238/238** việc của người dùng giả lập |
+
+**Về ISO/TR 11462-3:** đây là bộ số liệu quốc tế để kiểm phần mềm SPC, hãng Q-DAS (qs-STAT) cũng dùng để tự kiểm. So giới hạn kiểm soát Xbar-S, Xbar-R, I-MR, chỉ số Pp/Ppk và tín hiệu bất thường. Hai mục lệch là cùng một điểm (nhóm 39, bộ 4): trung bình nhóm cao hơn UCL nên app báo vượt trên, giống kết quả của qs-STAT, còn bảng tham chiếu bản mình có lại xếp vào vượt dưới. Đáp số lấy từ tài liệu kiểm số do Hexagon Q-DAS công bố. Đây là **tự kiểm, không phải chứng chỉ**; ISO không cấp chứng chỉ theo tài liệu này. Chưa so biểu đồ trung vị và các phân bố không chuẩn.
 
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.1.5 (01/01/2027), đang phát hành:** sửa các chỗ ra số sai: một cột số có dấu ngăn hàng nghìn ("1,234.5") bị cắt đôi, số lớn dao động nhỏ hiện UCL/LCL giống nhau, chu kỳ máy quên thời gian đổi mã, gõ 0.9 thay cho 90%, Wilcoxon ghép cặp, báo động oan khi điểm nằm đúng đường trung bình. Phần lớn nhờ một bạn trên Facebook kiểm và gửi báo cáo. Nên cập nhật.
+**Bản 1.2 (01/01/2027), đang phát hành:**
+- **Bản Offline cho máy công ty:** trình duyệt chặn mọi kết nối mạng của app, kèm trang [dành cho bộ phận IT](https://github.com/hoangdaohuy/SPC-Tracker/blob/main/IT-SECURITY.md).
+- **Đối chiếu với chuẩn bên ngoài:** 10 bộ số liệu tham chiếu của ISO/TR 11462-3:2020 và ví dụ trong AIAG MSA 4 (xem mục Kiểm thử).
+- **Đổi mục không mất thiết lập:** cột đã chọn và LSL/USL được giữ. Mọi mục lấy cùng một cột số đo, bỏ qua cột số thứ tự.
+- **Nhắc khi số liệu đáng ngờ:** dòng không theo thứ tự ngày (có nút xếp lại), tên nhóm chỉ khác chữ hoa, dòng trống giữa các số, quên cột trạng thái ở báo cáo tuổi thọ, CSV từ HMI bị dồn cột, X và Y trùng cột.
+- **Số hiện rõ hơn:** thêm 2 số lẻ so với số liệu gốc; Cpk sát ngưỡng hiện 3 số lẻ.
+- **Nhớ số liệu lần trước** trên máy bạn: tắt được, có nút Xoá. Máy dùng chung thì nên tắt ô này.
+- **Dễ truy lại:** báo cáo xuất ra ghi giờ tính, phiên bản app và các thiết lập đã chọn. File không mở được thì kết quả cũ bị xoá, không để hiểu nhầm.
+- **Khó vỡ hơn:** ô số để trống hoặc gõ nhầm chữ thì app nói rõ ô nào, báo cáo không còn hiện "null"; gõ số lạ không còn làm app treo ở mục hệ số gia tốc.
+- **Không báo "đạt" vội:** Cpk đủ mà Ppk chưa đủ thì ghi "chưa kết luận". Báo cáo tự kiểm chéo Cpk = Cp(1−k), Ppk = Pp(1−k), nhắc khi Ppk cao hơn hẳn Cpk.
+- **Xbar-R:** nhắc khi nhóm con đang trộn hai nhóm trong bảng, hoặc mọi nhóm có R = 0.
+- **Gọn hơn:** mở lần đầu chỉ hiện tiếng Việt, nút EN để đổi.
+- Nút xuất gom vào một bảng; thêm mục "Có gì mới" trong app.
+
+**Bản 1.1.5:** sửa các chỗ ra số sai: một cột số có dấu ngăn hàng nghìn ("1,234.5") bị cắt đôi, số lớn dao động nhỏ hiện UCL/LCL giống nhau, chu kỳ máy quên thời gian đổi mã, gõ 0.9 thay cho 90%, Wilcoxon ghép cặp, báo động oan khi điểm nằm đúng đường trung bình. Phần lớn nhờ báo cáo của Thuong Le.
 
 **Bản 1.1.4:** đọc đúng một cột số dấu phẩy ("117,4") nằm dưới phần thông tin máy có tab hoặc dấu chấm phẩy. Bản cũ tách mỗi số thành hai cột mà không báo.
 
@@ -50,12 +72,18 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 
 **Bản 1.1.1:** đọc đúng một cột số dùng dấu phẩy ("12,02"); báo cáo release đầu ca không còn bỏ sót chỗ hỏng từ thứ tư trở đi.
 
-**Bản 1.2, đang kiểm thử, sắp phát hành:**
-- Trang bị tải lại đột ngột: bấm một nút để khôi phục số liệu đang làm. Số liệu chỉ nằm trong thẻ trình duyệt của bạn, đóng thẻ là hết.
-- File CSV từ màn hình máy (HMI) có hàng thiếu hoặc thừa ô: cảnh báo số có thể đã dồn sang sai cột, kèm số dòng.
-- Cảnh báo khi chọn nhầm: X và Y trùng cột, trung bình nằm ngoài LSL/USL, quên cột số lượng khi kiểm định khi bình phương, chọn sai cột đáp ứng.
-- "Điểm ngoài giới hạn" ghi rõ bao nhiêu điểm và là điểm số mấy.
-- Thông báo lỗi nêu tên cột và cách sửa.
+## 🙏 Cảm ơn người góp ý
+Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là sửa ngay.
+
+| Ai | Đã giúp gì | Bản |
+|---|---|---|
+| **Thuong Le** | Kiểm độc lập bằng Python, gửi báo cáo 17 điểm: 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện. Nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ ở 1.2 | 1.1.5, 1.2 |
+| **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
+| **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
+| **Le Anh Duc** | Góp ý góc nhìn bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT | 1.2 |
+| **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
+
+Ý tưởng đang xét cho bản sau: xuất theo mẫu báo cáo của công ty (Long Võ), nhận số thẳng từ máy đo (Anthony Nguyen, Nguyễn Trung, Trương Thiên Đỉnh), cho AI agent dùng app (Nguyen Phuc).
 
 ## App làm được gì
 - Dán số liệu từ Excel là có biểu đồ: biểu đồ kiểm soát, Cpk, Cmk, Gage R&R, độ tin cậy, thiết kế thực nghiệm.
