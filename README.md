@@ -45,6 +45,8 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 
 **Về ISO/TR 11462-3:** đây là bộ số liệu quốc tế để kiểm phần mềm SPC, hãng Q-DAS (qs-STAT) cũng dùng để tự kiểm. So giới hạn kiểm soát Xbar-S, Xbar-R, I-MR, chỉ số Pp/Ppk và tín hiệu bất thường. Hai mục lệch là cùng một điểm (nhóm 39, bộ 4): trung bình nhóm cao hơn UCL nên app báo vượt trên, giống kết quả của qs-STAT, còn bảng tham chiếu bản mình có lại xếp vào vượt dưới. Đáp số lấy từ tài liệu kiểm số do Hexagon Q-DAS công bố. Đây là **tự kiểm, không phải chứng chỉ**; ISO không cấp chứng chỉ theo tài liệu này. Chưa so biểu đồ trung vị và các phân bố không chuẩn.
 
+**Có thể khác phần mềm ở công ty bạn:** app tính theo công thức công bố. Phần mềm chuyên dụng như qs-STAT, hoặc mẫu tính riêng của từng công ty, có thể tự chọn phân bố, xử lý giá trị ngoại lai hay cách ước lượng σ theo quy tắc riêng, nên có trường hợp ra số khác. Trước khi so, hãy kiểm hai bên có cùng phân bố, cùng cách tính σ và cỡ nhóm con không. Hồ sơ chính thức thì theo phần mềm và quy định công ty.
+
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
