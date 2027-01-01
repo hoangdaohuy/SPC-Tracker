@@ -5,6 +5,8 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 *A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html), opens in Google Chrome. Videos are in Vietnamese.*
 
 ## ⬇️ Tải app miễn phí
+![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.348** lượt tải cộng dồn mọi bản (tính đến 01/01/2027; huy hiệu tự cập nhật).
+
 ### [Bấm vào đây để tải](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html)
 1. Tải file `SPC-Tracker-1file.html` về máy tính.
 2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
@@ -15,6 +17,16 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 **Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
 
 Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 09/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+
+## 🧭 Vì sao có nhiều bản?
+Cả bốn file tính giống hệt nhau, chỉ khác cách mở và cách dùng ở công ty.
+
+| Bạn là ai | Tải file nào | Vì sao |
+|---|---|---|
+| Dùng cá nhân, muốn nhanh | `SPC-Tracker-1file.html` | Bấm đúp là mở, không cài gì |
+| Thích có biểu tượng trên màn hình | `SPC-Tracker-Setup.exe` | Cài như phần mềm Windows bình thường |
+| Dùng ở nhà máy, cần IT duyệt | `SPC-Tracker-Offline.html` | IT lo nhất là số liệu đi ra ngoài: bản này bị trình duyệt chặn mọi kết nối mạng |
+| Muốn chép qua USB, có kèm hướng dẫn | `SPC-Tracker.zip` | Giải nén là chạy |
 
 ![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
 
@@ -40,6 +52,7 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 | Có khớp chuẩn bên ngoài không? | **134/136** mục so với 10 bộ số liệu tham chiếu ISO/TR 11462-3:2020; **14/14** giá trị ví dụ AIAG MSA 4 (Gage R&R, kappa, tuyến tính) |
 | Kiểm lại lần hai, số liệu khác và đáp số từ SciPy? | **27.489** giá trị trên 6.468 bảng mới, lệch 1, ở số lẻ thứ ba, do app cố ý làm tròn xuống khi Cpk sát ngưỡng (I-MR, Xbar-R, Cpk, t-test, ANOVA, Levene, Bartlett, Mann-Whitney, hồi quy, tương quan, Weibull, khi bình phương) |
 | Các chỉ số có mâu thuẫn nhau không? | 16 ràng buộc, **5.952** lượt kiểm, vi phạm 0. Ví dụ Cpk ≤ Cp, GRR² = EV² + AV², p < 0,05 khi khoảng tin cậy không chứa 0 |
+| Số liệu không chuẩn: Pp/Ppk theo phân vị có đúng không? | So với SciPy trên 248 bảng, trong đó 216 bảng không chuẩn: lệch 0 |
 | Cố làm app vỡ thì sao? | 181 mục × 13 bảng xấu và 12 giá trị lạ ở mỗi ô nhập: sửa hết các chỗ hiện số vô nghĩa. Còn 2 mục vẽ hàm số chậm 4–10 giây khi gõ dải rất rộng (từ 99.999) |
 | Giao diện có dùng được không? | **238/238** việc của người dùng giả lập |
 
@@ -50,7 +63,12 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.2 (01/01/2027), đang phát hành:**
+**Bản 1.2.1 (01/01/2027), đang phát hành:**
+- **Số liệu không chuẩn:** báo cáo Cpk thêm Pp/Ppk theo phân vị (ISO 22514-2). App thử 8 phân bố (chuẩn, lô-ga chuẩn, Weibull, Gamma, logistic, log-logistic, mũ, nửa chuẩn) và ghi rõ đã dùng phân bố nào. Theo cách này chưa đủ thì ghi "chưa kết luận", không ghi "đạt".
+- **Giá trị nằm quá xa:** chỉ ra số nào, dòng nào, và Ppk nếu không tính chúng. App không tự bỏ số nào.
+- **Ghi rõ cách tính σ** trong báo cáo Cpk, để đối chiếu với phần mềm khác hoặc mẫu của công ty.
+
+**Bản 1.2 (01/01/2027):**
 - **Bản Offline cho máy công ty:** trình duyệt chặn mọi kết nối mạng của app, kèm trang [dành cho bộ phận IT](https://github.com/hoangdaohuy/SPC-Tracker/blob/main/IT-SECURITY.md).
 - **Đối chiếu với chuẩn bên ngoài:** 10 bộ số liệu tham chiếu của ISO/TR 11462-3:2020 và ví dụ trong AIAG MSA 4 (xem mục Kiểm thử).
 - **Đổi mục không mất thiết lập:** cột đã chọn và LSL/USL được giữ. Mọi mục lấy cùng một cột số đo, bỏ qua cột số thứ tự.
@@ -82,7 +100,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 | **Thuong Le** | Kiểm độc lập bằng Python, gửi báo cáo 17 điểm: 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện. Nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ ở 1.2 | 1.1.5, 1.2 |
 | **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
-| **Le Anh Duc** | Góp ý góc nhìn bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT | 1.2 |
+| **Le Anh Duc** | Góp ý góc nhìn bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Chỉ ra phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
 | **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
 
 Ý tưởng đang xét cho bản sau: xuất theo mẫu báo cáo của công ty (Long Võ), nhận số thẳng từ máy đo (Anthony Nguyen, Nguyễn Trung, Trương Thiên Đỉnh), cho AI agent dùng app (Nguyen Phuc).
