@@ -100,7 +100,6 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 | **Thuong Le** | Kiểm độc lập bằng Python, gửi báo cáo 17 điểm: 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện. Nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ ở 1.2 | 1.1.5, 1.2 |
 | **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
-| **Le Anh Duc** | Góp ý góc nhìn bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Chỉ ra phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
 | **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
 
 Ý tưởng đang xét cho bản sau: xuất theo mẫu báo cáo của công ty (Long Võ), nhận số thẳng từ máy đo (Anthony Nguyen, Nguyễn Trung, Trương Thiên Đỉnh), cho AI agent dùng app (Nguyen Phuc).
