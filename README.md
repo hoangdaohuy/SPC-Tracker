@@ -5,7 +5,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 *A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html), opens in Google Chrome. Videos are in Vietnamese.*
 
 ## ⬇️ Tải app miễn phí
-![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.348** lượt tải cộng dồn mọi bản (tính đến 01/01/2027; huy hiệu tự cập nhật).
+![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.501** lượt tải cộng dồn mọi bản (tính đến 01/01/2027; huy hiệu tự cập nhật).
 
 ### [Bấm vào đây để tải](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html)
 1. Tải file `SPC-Tracker-1file.html` về máy tính.
@@ -63,7 +63,17 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.2.1 (01/01/2027), đang phát hành:**
+**Bản 1.2.2 (01/01/2027), đang phát hành:**
+- **Báo cáo đánh giá người kiểm (OK/NG), nên xem lại nếu đã dùng:** với bảng 4 cột, app có thể tự chọn ngược cột "chấm" và cột "đáp án chuẩn", làm tỉ lệ bỏ sót và báo nhầm bị đổi chỗ. Nay app chọn theo tên cột và ghi rõ đáp án lấy từ cột nào.
+- **Tổng chi phí sở hữu (TCO), nên xem lại nếu đã ghi tiền thanh lý bằng số dương:** app hỏi lại đó là tiền thu về hay phải chi, không tự cộng vào chi phí.
+- **OEE:** ca thiếu số liệu thì app dừng lại và chỉ rõ dòng, không âm thầm bỏ cả ca.
+- **Tự chọn cột số đo:** mọi mục bỏ qua cột số lô, mã, số máy. Tên cột gõ không dấu ("So lo", "Nhom") cũng nhận ra.
+- **Xbar-R** báo khi thiếu một dòng làm lệch nhóm. **Histogram có Cpk** và **biểu đồ MA** nhắc khi các dòng sai thứ tự ngày.
+- Số lớn viết "1 900", không viết "1,900". Bảng quá lớn không nhớ được thì app nói. Hai nhà thầu bằng điểm thì ghi là bằng điểm.
+
+Chín điểm này do **Thuong Le** tìm ra khi kiểm lại bản 1.2.1.
+
+**Bản 1.2.1 (01/01/2027):**
 - **Số liệu không chuẩn:** báo cáo Cpk thêm Pp/Ppk theo phân vị (ISO 22514-2). App thử 8 phân bố (chuẩn, lô-ga chuẩn, Weibull, Gamma, logistic, log-logistic, mũ, nửa chuẩn) và ghi rõ đã dùng phân bố nào. Theo cách này chưa đủ thì ghi "chưa kết luận", không ghi "đạt".
 - **Giá trị nằm quá xa:** chỉ ra số nào, dòng nào, và Ppk nếu không tính chúng. App không tự bỏ số nào.
 - **Ghi rõ cách tính σ** trong báo cáo Cpk, để đối chiếu với phần mềm khác hoặc mẫu của công ty.
@@ -97,7 +107,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 
 | Ai | Đã giúp gì | Bản |
 |---|---|---|
-| **Thuong Le** | Kiểm độc lập bằng Python, gửi báo cáo 17 điểm: 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện. Nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ ở 1.2 | 1.1.5, 1.2 |
+| **Thuong Le** | Kiểm độc lập hai lần. Lần một: báo cáo 17 điểm, 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện; nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ. Kiểm lại 1.2.1: thêm 9 điểm, trong đó 3 chỗ ra số sai, sửa ở 1.2.2 | 1.1.5, 1.2, 1.2.2 |
 | **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
