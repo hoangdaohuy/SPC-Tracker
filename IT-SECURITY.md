@@ -38,7 +38,7 @@ Các phép thử trong mục này do tác giả tự làm. Bản 1.4.0 và 1.4.1
 - Lỗi đã công bố của hai thư viện (CVE-2023-46308 của plotly.js; CVE-2023-30533, CVE-2024-22363 của SheetJS) đều đã được vá ở phiên bản đang dùng.
 
 ## Người dùng kiểm độc lập (bản 1.3.0, 02/01/2027)
-Thuong Le kiểm theo lời mời của tác giả, chỉ dùng số liệu giả.
+Thuong Le kiểm theo lời mời của tác giả, có dùng Claude (cùng loại AI đã viết app), chỉ dùng số liệu giả.
 - Mã băm của 3 file và bản zip khớp trang phát hành.
 - Bản Offline: theo dõi mọi yêu cầu mạng khi vẽ 15 loại biểu đồ và xuất 5 kiểu file, không gói nào ra ngoài. Chủ động gửi bằng fetch, XHR, sendBeacon, ảnh, WebSocket, form: đều bị chặn.
 - Mã lạ và công thức lạ trong bảng không chạy, cả trong app lẫn file xuất ra.
