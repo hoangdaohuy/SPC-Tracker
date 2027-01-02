@@ -5,7 +5,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 *A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download for Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (needs Google Chrome). Interface in English, Vietnamese, German, French, Spanish and Chinese. Videos are in Vietnamese.*
 
 ## ⬇️ Tải app miễn phí
-![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.725** lượt tải cộng dồn mọi bản (tính đến 02/01/2027; huy hiệu tự cập nhật).
+![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.798** lượt tải cộng dồn mọi bản (tính đến 02/01/2027; huy hiệu tự cập nhật).
 
 ### [Tải bản cài cho Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (nên dùng, mỗi bản 6 tháng, 3,7 MB)
 1. Tải `SPC-Tracker-Setup.exe`, bấm đúp để cài. Không cần quyền quản trị, không cần tài khoản. Máy cần có Google Chrome.
@@ -16,7 +16,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 
 **Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
 
-**Hạn dùng của bản 1.3.0:** bản cài và Offline đến hết 05/07/2027, bản web và portable đến hết 09/03/2027. Sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+**Hạn dùng của bản 1.4.0:** bản cài và Offline đến hết 05/07/2027, bản web và portable đến hết 09/03/2027. Sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ## 🧭 Vì sao có nhiều bản?
 Cả bốn file tính giống hệt nhau, chỉ khác cách mở và cách dùng ở công ty.
@@ -65,7 +65,17 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.3.0 (02/01/2027), đang phát hành:**
+**Bản 1.4.0 (02/01/2027), đang phát hành:**
+- **Lấy số từ SQL Server qua Excel:** bấm "SQL Server?" cạnh mục Số liệu, có hướng dẫn từng bước. App không tự nối vào máy chủ.
+- **Biểu đồ cột có thanh sai số** (SD, SE, CI) và ngoặc đánh dấu nhóm nào khác nhau. Gõ "ngoặc" ở ô tìm. Cảm ơn **Nguyễn Hoàng Nam** góp ý.
+- **Biểu đồ dòng chảy Sankey:** thấy số lượng đi đâu qua từng công đoạn. Công đoạn nào vào, ra không khớp thì app nhắc.
+- **Thống kê mô tả** có histogram, box plot và khoảng tin cậy 95% của trung bình, trung vị trong cùng một hình.
+- **Hai lý thuyết cho số khác nhau thì hiện cả hai** (so nhóm, khoảng tin cậy trung vị), nói vì sao khác và ghi bài báo gốc.
+- **Báo cáo năng lực:** số liệu không chuẩn thì tích "Đổi phân bố khác", app gợi ý phân bố nào khớp, bạn tự chọn và ghi lý do. Không tích thì mọi số như cũ.
+- **Sửa lỗi kết quả cũ còn nằm lại:** chưa có số liệu mà đổi sang mục khác thì hình và số của mục trước vẫn hiện. Nay được dọn sạch. Lỗi này tìm ra nhờ thử tổ hợp từng cặp (mục × ngôn ngữ × bảng).
+- Khung bên trái gọn hơn, các ô luôn ngang hàng nhau ở mọi thứ tiếng.
+
+**Bản 1.3.0 (02/01/2027):**
 - **Thêm 4 thứ tiếng và chế độ EN+VI:** Đức, Pháp, Tây Ban Nha, Trung Quốc. EN+VI hiện tiếng Việt là chính, tiếng Anh nhỏ đi kèm. Đổi ở ô nhỏ góc trên bên phải; báo cáo và file xuất đổi theo. Bốn thứ tiếng mới do AI dịch, chưa có người bản ngữ đọc lại, thấy chữ nào sai thì nhắn mình.
 - **Nên dùng bản cài:** mỗi bản 6 tháng. Bản web và portable để dùng thử, mỗi bản 66 ngày. Trên bản web, bấm **Vì sao?** ở đầu trang để xem lý do.
 - Ô ngôn ngữ ghi đúng thứ tiếng đang hiện. Cảm ơn **Đức** đã chỉ ra.
@@ -128,6 +138,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
 | **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
 | **Đức** | Chỉ ra nút ngôn ngữ ghi một đằng, màn hình hiện một nẻo | 1.3.0 |
+| **Nguyễn Hoàng Nam** | Góp ý biểu đồ cột có thanh sai số kèm ngoặc so sánh, Sankey, và gộp histogram với box plot | 1.4.0 |
 
 ### Người làm và các AI cùng làm
 | Ai | Phần việc |
@@ -147,7 +158,7 @@ AI có thể sai, nên kết quả vẫn được đối chiếu với SciPy, IS
 - Hỏi AI để được gợi ý biểu đồ (tùy chọn, dùng API key của bạn). App chỉ gửi tên cột, kiểu cột, số dòng và câu hỏi, không gửi số đo.
 - Số liệu được xử lý ngay trên máy bạn.
 
-## Danh sách đầy đủ: 181 đồ thị, báo cáo và phép phân tích
+## Danh sách đầy đủ: 183 đồ thị, báo cáo và phép phân tích
 Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là gì — giới thiệu nhanh**](180-loai-chart-la-gi.md): mỗi nhóm dùng để làm gì.
 
 <details><summary><b>Hay dùng</b> (13)</summary>
@@ -245,7 +256,7 @@ Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là g
 - Ngân sách độ không đảm bảo đo dạng bảng (GUM, có hệ số nhạy)
 
 </details>
-<details><summary><b>Kiểm định giả thuyết, ANOVA &amp; hồi quy</b> (23)</summary>
+<details><summary><b>Kiểm định giả thuyết, ANOVA &amp; hồi quy</b> (24)</summary>
 
 - Kiểm định t một mẫu
 - Kiểm định t ghép cặp
@@ -270,6 +281,7 @@ Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là g
 - ANOVA tổng quát (cho phép không cân bằng)
 - Số liệu kèm đường cong tự nhập
 - Phân bố có đuôi Pareto
+- Cột trung bình kèm thanh sai số và ngoặc so sánh
 
 </details>
 <details><summary><b>Thiết kế thực nghiệm / thí nghiệm (DOE)</b> (10)</summary>
@@ -329,7 +341,7 @@ Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là g
 - Phân tán theo nhóm
 
 </details>
-<details><summary><b>Phân bố dữ liệu</b> (14)</summary>
+<details><summary><b>Phân bố dữ liệu</b> (15)</summary>
 
 - Histogram hai biến
 - Phân tán kèm histogram
@@ -345,6 +357,7 @@ Bấm vào từng nhóm để xem. 👉 Hoặc đọc [**180+ loại chart là g
 - Hình sao (glyph)
 - Biplot (PCA)
 - Biểu đồ biến thiên
+- Biểu đồ dòng chảy Sankey (từ đâu tới đâu, bao nhiêu)
 
 </details>
 <details><summary><b>Dữ liệu rời rạc</b> (6)</summary>
