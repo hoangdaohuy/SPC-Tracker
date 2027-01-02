@@ -68,7 +68,7 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Bản 1.4.1 (02/01/2027), đang phát hành:**
 - **Sửa lỗi đọc file hỏng:** file Excel hỏng, hoặc ảnh, PDF bị đổi đuôi thành `.xlsx`, `.csv` từng bị đọc thành bảng vô nghĩa mà không báo. Nay app báo không đọc được. File Excel lỡ đặt đuôi `.csv` vẫn mở đúng.
 - Cách tính không đổi so với 1.4.0.
-- **Kiểm an ninh độc lập:** **Thuong Le** kiểm bản 1.3.0 (02/01/2027), tự dựng máy nhận và thử 6 đường gửi dữ liệu: không lấy được dữ liệu ra khỏi bản Offline, mã lạ trong bảng không chạy, API key không bị lưu. Lỗi đọc file hỏng ở trên cũng do bạn ấy tìm ra. Việc cài và gỡ trên máy ảo chưa thử.
+- **Kiểm an ninh độc lập:** **Thuong Le** kiểm bản 1.3.0 (02/01/2027), có dùng Claude, dựng máy nhận và thử 6 đường gửi dữ liệu: không lấy được dữ liệu ra khỏi bản Offline, mã lạ trong bảng không chạy, API key không bị lưu. Lỗi đọc file hỏng ở trên cũng do bạn ấy tìm ra. Việc cài và gỡ trên máy ảo chưa thử.
 
 **Bản 1.4.0 (02/01/2027):**
 - **Lấy số từ SQL Server qua Excel:** bấm "SQL Server?" cạnh mục Số liệu, có hướng dẫn từng bước. App không tự nối vào máy chủ.
@@ -137,7 +137,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 
 | Ai | Đã giúp gì | Bản |
 |---|---|---|
-| **Thuong Le** | Kiểm độc lập ba lần. Lần một: báo cáo 17 điểm, 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện; nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ. Kiểm lại 1.2.1: thêm 9 điểm, trong đó 3 chỗ ra số sai, sửa ở 1.2.2. Kiểm an ninh bản 1.3.0, tìm ra lỗi đọc file hỏng, sửa ở 1.4.1 | 1.1.5, 1.2, 1.2.2, 1.4.1 |
+| **Thuong Le** | Kiểm độc lập ba lần. Lần một: báo cáo 17 điểm, 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện; nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ. Kiểm lại 1.2.1: thêm 9 điểm, trong đó 3 chỗ ra số sai, sửa ở 1.2.2. Kiểm an ninh độc lập bản 1.3.0 (có dùng Claude), tìm ra lỗi đọc file hỏng, sửa ở 1.4.1 | 1.1.5, 1.2, 1.2.2, 1.4.1 |
 | **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
