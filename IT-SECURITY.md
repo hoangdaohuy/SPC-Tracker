@@ -1,5 +1,5 @@
 # Dành cho bộ phận IT · For IT and security reviewers
-SPC Tracker 1.3.0. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
+SPC Tracker 1.4.0. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
 
 ## Chọn bản nào
 | Ai dùng | File | Kết nối mạng |
@@ -26,8 +26,8 @@ Cách tính và biểu đồ ở hai bản giống nhau. Bản Offline không c�
 3. Mở app, bấm F12, thẻ Network, dán số liệu và vẽ: không có yêu cầu nào ra ngoài.
 4. Chặn Internet của máy rồi dùng lại: app vẫn chạy.
 
-## Đã tự thử (bản 1.3.0, 02/01/2027)
-Các phép thử do tác giả tự làm. ChatGPT, Gemini, DeepSeek, Qwen, Grok và Mistral được hỏi nên thử gì (chỉ đọc mô tả, không xem mã nguồn); cách nào chưa thử thì làm thêm.
+## Đã tự thử (làm trên bản 1.3.0, 02/01/2027)
+Các phép thử do tác giả tự làm. Bản 1.4.0 không thêm kết nối mạng hay thư viện nào; mục "SQL Server?" chỉ là trang hướng dẫn, app không tự nối vào máy chủ. ChatGPT, Gemini, DeepSeek, Qwen, Grok và Mistral được hỏi nên thử gì (chỉ đọc mô tả, không xem mã nguồn); cách nào chưa thử thì làm thêm.
 - Bảng chứa 8 kiểu chèn mã (`<script>`, `onerror`, `javascript:`, iframe, công thức Excel…) ở tên cột và ô chữ, chạy qua 181 mục và qua file CSV: không đoạn nào chạy.
 - Dựng máy chủ thật trên máy rồi thử gửi dữ liệu ra bằng fetch, ảnh, iframe, script, CSS, font, form, worker…: không yêu cầu nào tới được máy chủ. Thêm mã lạ vào trang: bị chặn.
 - Báo cáo HTML và ảnh SVG tải về từ bảng có mã lạ: mở bằng Chrome không chạy mã. File Excel, Word, PowerPoint xuất ra: không có macro, không có công thức lạ, không có liên kết ra ngoài.
