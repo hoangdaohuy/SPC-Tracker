@@ -1,5 +1,5 @@
 # Dành cho bộ phận IT · For IT and security reviewers
-SPC Tracker 1.2.3. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
+SPC Tracker 1.3.0. Trang này giúp bạn tự kiểm, không thay cho việc duyệt nội bộ. **Chưa có bên thứ ba nào đánh giá bảo mật app này.**
 
 ## Chọn bản nào
 | Ai dùng | File | Kết nối mạng |
@@ -14,7 +14,7 @@ Cách tính và biểu đồ ở hai bản giống nhau. Bản Offline không c�
 |---|---|
 | App là gì? | Một file HTML tĩnh chạy trong Chrome. Không có máy chủ, tài khoản, dịch vụ nền hay tiện ích trình duyệt |
 | Số liệu đi đâu? | Ở lại trên máy. File Excel/CSV được đọc trong trình duyệt |
-| Có lưu lại không? | Bảng gần nhất lưu trong `localStorage` của trình duyệt. Tắt bằng ô "Nhớ số liệu", xoá bằng nút Xoá |
+| Có lưu lại không? | **Bản Offline: mặc định không** (chỉ giữ tạm trong thẻ đang mở, đóng thẻ là hết). Các bản khác lưu bảng gần nhất trong `localStorage`, không mã hoá. Chrome dùng chung chỗ này cho mọi file HTML mở từ ổ đĩa, nên một file HTML khác trên cùng máy có thể đọc được. Tắt bằng ô "Nhớ số liệu lần trước", xoá bằng nút Xoá |
 | Chống chèn mã? | Content-Security-Policy `default-src 'none'`; chỉ chạy các đoạn mã có SHA-256 ghi sẵn trong file. Mã của app không dùng `eval` hay `new Function` |
 | Hỏi AI gửi gì đi? (bản thường) | Tên cột, kiểu dữ liệu, số dòng và câu hỏi; không gửi giá trị đo. API key không được lưu |
 | Thư viện | plotly.js 2.35.2 (MIT), SheetJS CE 0.20.3 (Apache-2.0), đóng sẵn trong file, không tải từ CDN |
@@ -26,16 +26,23 @@ Cách tính và biểu đồ ở hai bản giống nhau. Bản Offline không c�
 3. Mở app, bấm F12, thẻ Network, dán số liệu và vẽ: không có yêu cầu nào ra ngoài.
 4. Chặn Internet của máy rồi dùng lại: app vẫn chạy.
 
-## Đã tự thử (01/01/2027)
+## Đã tự thử (bản 1.3.0, 02/01/2027)
+Các phép thử do tác giả tự làm. ChatGPT, Gemini, DeepSeek, Qwen, Grok và Mistral được hỏi nên thử gì (chỉ đọc mô tả, không xem mã nguồn); cách nào chưa thử thì làm thêm.
 - Bảng chứa 8 kiểu chèn mã (`<script>`, `onerror`, `javascript:`, iframe, công thức Excel…) ở tên cột và ô chữ, chạy qua 181 mục và qua file CSV: không đoạn nào chạy.
-- Thử gọi mạng từ trong bản Offline: bị chặn. Thử thêm mã lạ vào trang: bị chặn.
+- Dựng máy chủ thật trên máy rồi thử gửi dữ liệu ra bằng fetch, ảnh, iframe, script, CSS, font, form, worker…: không yêu cầu nào tới được máy chủ. Thêm mã lạ vào trang: bị chặn.
+- Báo cáo HTML và ảnh SVG tải về từ bảng có mã lạ: mở bằng Chrome không chạy mã. File Excel, Word, PowerPoint xuất ra: không có macro, không có công thức lạ, không có liên kết ra ngoài.
+- File Excel xấu (khai vùng quá lớn, thực thể ngoài, nội dung rác), công thức lồng sâu, bộ nhớ trình duyệt bị sửa: app không chạy mã lạ, không treo.
+- Câu trả lời giả của AI có kèm mã: không chạy. Nội dung gửi đi chỉ có tên cột, kiểu, số dòng và câu hỏi.
+- Đặt 12 DLL cùng tên DLL của Windows cạnh bộ cài: bộ cài không nạp cái nào.
+- **Hai chỗ tìm ra và đã sửa ở 1.3.0:** file Excel khai vùng quá lớn làm app treo; bảng đang nhớ bị file HTML khác đọc được (bản Offline nay mặc định không nhớ, các bản khác vẫn còn, xem bảng trên).
+- Lỗi đã công bố của hai thư viện (CVE-2023-46308 của plotly.js; CVE-2023-30533, CVE-2024-22363 của SheetJS) đều đã được vá ở phiên bản đang dùng.
 
 ## Giới hạn cần biết
 - Mã nguồn chưa công khai; mã trong file đã được nén. Cần xem mã để duyệt nội bộ thì liên hệ tác giả.
 - App được viết với trợ giúp của AI. Kiểm thử do tác giả tự làm.
 - Liên kết ra GitHub hoặc Gmail trong app vẫn mở trang web khi người dùng bấm vào.
 - CSP không bảo vệ khi chính file bị người khác sửa. Hãy tải từ trang phát hành, so SHA-256 và đặt ở thư mục chỉ đọc.
-- App dùng được đến hết 11/04/2027, sau đó cần tải bản mới.
+- Bản Offline và bản cài dùng đến hết 05/07/2027, bản web và portable đến hết 09/03/2027, sau đó cần tải bản mới.
 
 *English summary: single static HTML file, no server, no account. Use `SPC-Tracker-Offline.html` on company machines: its Content-Security-Policy blocks all network requests and only hash-listed scripts can run. Not independently audited, not code-signed; verify the SHA-256 on the release page.*
 
