@@ -5,7 +5,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 *A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download for Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (needs Google Chrome). Interface in English, Vietnamese, German, French, Spanish and Chinese. Videos are in Vietnamese.*
 
 ## ⬇️ Tải app miễn phí
-![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.798** lượt tải cộng dồn mọi bản (tính đến 02/01/2027; huy hiệu tự cập nhật).
+![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.839** lượt tải cộng dồn mọi bản (tính đến 02/01/2027; huy hiệu tự cập nhật).
 
 ### [Tải bản cài cho Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (nên dùng, mỗi bản 6 tháng, 3,7 MB)
 1. Tải `SPC-Tracker-Setup.exe`, bấm đúp để cài. Không cần quyền quản trị, không cần tài khoản. Máy cần có Google Chrome.
@@ -16,7 +16,7 @@ Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc 
 
 **Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
 
-**Hạn dùng của bản 1.4.0:** bản cài và Offline đến hết 05/07/2027, bản web và portable đến hết 09/03/2027. Sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+**Hạn dùng của bản 1.4.1:** bản cài và Offline đến hết 05/07/2027, bản web và portable đến hết 09/03/2027. Sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ## 🧭 Vì sao có nhiều bản?
 Cả bốn file tính giống hệt nhau, chỉ khác cách mở và cách dùng ở công ty.
@@ -65,7 +65,12 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.4.0 (02/01/2027), đang phát hành:**
+**Bản 1.4.1 (02/01/2027), đang phát hành:**
+- **Sửa lỗi đọc file hỏng:** file Excel hỏng, hoặc ảnh, PDF bị đổi đuôi thành `.xlsx`, `.csv` từng bị đọc thành bảng vô nghĩa mà không báo. Nay app báo không đọc được. File Excel lỡ đặt đuôi `.csv` vẫn mở đúng.
+- Cách tính không đổi so với 1.4.0.
+- **Kiểm an ninh độc lập:** **Thuong Le** kiểm bản 1.3.0 (02/01/2027), tự dựng máy nhận và thử 6 đường gửi dữ liệu: không lấy được dữ liệu ra khỏi bản Offline, mã lạ trong bảng không chạy, API key không bị lưu. Lỗi đọc file hỏng ở trên cũng do bạn ấy tìm ra. Việc cài và gỡ trên máy ảo chưa thử.
+
+**Bản 1.4.0 (02/01/2027):**
 - **Lấy số từ SQL Server qua Excel:** bấm "SQL Server?" cạnh mục Số liệu, có hướng dẫn từng bước. App không tự nối vào máy chủ.
 - **Biểu đồ cột có thanh sai số** (SD, SE, CI) và ngoặc đánh dấu nhóm nào khác nhau. Gõ "ngoặc" ở ô tìm. Cảm ơn **Nguyễn Hoàng Nam** góp ý.
 - **Biểu đồ dòng chảy Sankey:** thấy số lượng đi đâu qua từng công đoạn. Công đoạn nào vào, ra không khớp thì app nhắc.
@@ -132,7 +137,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 
 | Ai | Đã giúp gì | Bản |
 |---|---|---|
-| **Thuong Le** | Kiểm độc lập hai lần. Lần một: báo cáo 17 điểm, 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện; nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ. Kiểm lại 1.2.1: thêm 9 điểm, trong đó 3 chỗ ra số sai, sửa ở 1.2.2 | 1.1.5, 1.2, 1.2.2 |
+| **Thuong Le** | Kiểm độc lập ba lần. Lần một: báo cáo 17 điểm, 11 điểm sửa ở 1.1.5, 6 điểm ở 1.2. Góp ý gom nút xuất, bớt rối giao diện; nhắc tìm ca biên làm app vỡ, nhờ đó sửa thêm 7 chỗ. Kiểm lại 1.2.1: thêm 9 điểm, trong đó 3 chỗ ra số sai, sửa ở 1.2.2. Kiểm an ninh bản 1.3.0, tìm ra lỗi đọc file hỏng, sửa ở 1.4.1 | 1.1.5, 1.2, 1.2.2, 1.4.1 |
 | **Tran Brian** | Phản biện rằng bộ kiểm tự viết thì chưa đủ tin. Nhờ vậy có phần đối chiếu ISO/TR 11462-3 và AIAG MSA 4 | 1.2 |
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
