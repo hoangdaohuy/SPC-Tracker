@@ -34,9 +34,9 @@ Thiết bị đo loại 1 (Cg/Cgk) · Gage R&R (chéo, ANOVA) · Thiết bị đ
 *Dành cho phòng đo/hiệu chuẩn: tính độ không đảm bảo đo và so chuẩn.*
 Ngân sách độ không đảm bảo đo (GUM) · Số En (so chuẩn, có U) · Điểm z (thử nghiệm thành thạo) · Đường cong hiệu chuẩn · GUM dạng bảng (có hệ số nhạy).
 
-### Kiểm định giả thuyết, ANOVA & hồi quy (23)
+### Kiểm định giả thuyết, ANOVA & hồi quy (24)
 *Trả lời "khác biệt có ý nghĩa không": so trung bình, tỉ lệ, phương sai, tương quan, hồi quy.*
-t một mẫu · t ghép cặp · phương sai bằng nhau · 1 hoặc 2 tỉ lệ · ANOVA hai yếu tố · phi tham số (Mann-Whitney/Kruskal-Wallis) · Wilcoxon hạng có dấu · lực kiểm định & cỡ mẫu · thống kê mô tả · phương sai một mẫu · khi bình phương độ phù hợp · ma trận tương quan · máy tính xác suất · khoảng dung sai thống kê · ngoại lai (Grubbs) · ANOVA đo lặp · ANCOVA · so trung bình từ số liệu tóm tắt · ANOVA lồng nhau · hồi quy logistic · ANOVA tổng quát · số liệu kèm đường cong tự nhập · phân bố đuôi Pareto.
+t một mẫu · t ghép cặp · phương sai bằng nhau · 1 hoặc 2 tỉ lệ · ANOVA hai yếu tố · phi tham số (Mann-Whitney/Kruskal-Wallis) · Wilcoxon hạng có dấu · lực kiểm định & cỡ mẫu · thống kê mô tả · phương sai một mẫu · khi bình phương độ phù hợp · ma trận tương quan · máy tính xác suất · khoảng dung sai thống kê · ngoại lai (Grubbs) · ANOVA đo lặp · ANCOVA · so trung bình từ số liệu tóm tắt · ANOVA lồng nhau · hồi quy logistic · ANOVA tổng quát · số liệu kèm đường cong tự nhập · cột kèm thanh sai số và ngoặc so sánh · phân bố đuôi Pareto.
 
 ### Thiết kế thực nghiệm — DOE (10)
 *Thí nghiệm có kế hoạch để tìm yếu tố ảnh hưởng và điểm tối ưu với ít lần chạy nhất.*
@@ -58,9 +58,9 @@ Bậc thang · Miền (xếp chồng) · Đường 3D · Đường tham số 3D 
 *So quan hệ giữa các biến bằng điểm, bong bóng, theo nhóm.*
 Phân tán 3D · Bong bóng · Bong bóng 3D · Bầy ong · Bầy ong 3D · Mật độ điểm theo ô · Mẫu ô khác 0 (spy) · Phân tán theo nhóm.
 
-### Phân bố dữ liệu (14)
+### Phân bố dữ liệu (15)
 *Nhìn hình dạng, mật độ và cấu trúc nhiều chiều của dữ liệu.*
-Histogram hai biến · Phân tán kèm histogram · Violin · Đám mây mưa · Vành khuyên · Đám mây chữ · Đám mây bong bóng · Bản đồ nhiệt · Toạ độ song song · Ma trận phân tán · Đường cong Andrews · Hình sao (glyph) · Biplot (PCA) · Biểu đồ biến thiên.
+Histogram hai biến · Phân tán kèm histogram · Violin · Đám mây mưa · Vành khuyên · Đám mây chữ · Đám mây bong bóng · Bản đồ nhiệt · Toạ độ song song · Ma trận phân tán · Đường cong Andrews · Hình sao (glyph) · Biplot (PCA) · Biểu đồ biến thiên · Dòng chảy Sankey.
 
 ### Dữ liệu rời rạc (6)
 *Cột các kiểu, kể cả 3D và biểu đồ que.*
