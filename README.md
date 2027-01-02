@@ -1,32 +1,32 @@
 # Vẽ Thống Kê · SPC Tracker (bản demo)
 
-Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc nhìn của một process engineer làm việc với SPC và IATF 16949. Mở bằng Google Chrome, không cần cài đặt.
+Công cụ vẽ biểu đồ và thống kê chất lượng, làm dưới góc nhìn của một process engineer làm việc với SPC và IATF 16949. Chạy bằng Google Chrome, có bản cài và bản mở thẳng.
 
-*A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html), opens in Google Chrome. Videos are in Vietnamese.*
+*A free demo tool for SPC charts and quality statistics, made by a process engineer. [Free download for Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (needs Google Chrome). Interface in English, Vietnamese, German, French, Spanish and Chinese. Videos are in Vietnamese.*
 
 ## ⬇️ Tải app miễn phí
-![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.501** lượt tải cộng dồn mọi bản (tính đến 01/01/2027; huy hiệu tự cập nhật).
+![Lượt tải cộng dồn](https://img.shields.io/github/downloads/hoangdaohuy/SPC-Tracker/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i) **1.725** lượt tải cộng dồn mọi bản (tính đến 02/01/2027; huy hiệu tự cập nhật).
 
-### [Bấm vào đây để tải](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html)
-1. Tải file `SPC-Tracker-1file.html` về máy tính.
-2. Bấm đúp để mở bằng Google Chrome. Không cần cài đặt, không cần tài khoản.
-3. Bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
+### [Tải bản cài cho Windows](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (nên dùng, mỗi bản 6 tháng, 3,7 MB)
+1. Tải `SPC-Tracker-Setup.exe`, bấm đúp để cài. Không cần quyền quản trị, không cần tài khoản. Máy cần có Google Chrome.
+2. File chưa có chữ ký số nên Windows có thể cảnh báo: bấm **More info**, rồi **Run anyway**.
+3. Mở app từ biểu tượng trên màn hình, bấm **Dùng số liệu mẫu** để xem thử, hoặc dán bảng số liệu từ Excel.
 
-**Thích có bản cài đặt?** [Tải SPC-Tracker-Setup.exe](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Setup.exe) (Windows, 3,7 MB): có biểu tượng trên màn hình, không cần quyền quản trị. File chưa có chữ ký số nên Windows có thể cảnh báo, khi đó bấm **More info**, rồi **Run anyway**.
+**Chỉ muốn thử nhanh?** [Tải SPC-Tracker-1file.html](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-1file.html), bấm đúp là mở, không cài gì. Bản này dùng được 66 ngày.
 
 **Dùng trên máy công ty?** [Tải bản Offline](https://github.com/hoangdaohuy/SPC-Tracker/releases/latest/download/SPC-Tracker-Offline.html): cùng cách tính, trình duyệt chặn mọi kết nối mạng của app. Gửi kèm trang [dành cho bộ phận IT](IT-SECURITY.md) để IT xem trước khi duyệt.
 
-Mỗi bản dùng được 99 ngày từ ngày phát hành (bản này đến hết 11/04/2027), sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
+**Hạn dùng của bản 1.3.0:** bản cài và Offline đến hết 05/07/2027, bản web và portable đến hết 09/03/2027. Sau đó tải bản mới miễn phí. Góp ý bằng nút 💬 trong app. [Xem các bản phát hành](https://github.com/hoangdaohuy/SPC-Tracker/releases).
 
 ## 🧭 Vì sao có nhiều bản?
 Cả bốn file tính giống hệt nhau, chỉ khác cách mở và cách dùng ở công ty.
 
-| Bạn là ai | Tải file nào | Vì sao |
-|---|---|---|
-| Dùng cá nhân, muốn nhanh | `SPC-Tracker-1file.html` | Bấm đúp là mở, không cài gì |
-| Thích có biểu tượng trên màn hình | `SPC-Tracker-Setup.exe` | Cài như phần mềm Windows bình thường |
-| Dùng ở nhà máy, cần IT duyệt | `SPC-Tracker-Offline.html` | IT lo nhất là số liệu đi ra ngoài: bản này bị trình duyệt chặn mọi kết nối mạng |
-| Muốn chép qua USB, có kèm hướng dẫn | `SPC-Tracker.zip` | Giải nén là chạy |
+| Bạn là ai | Tải file nào | Mỗi bản dùng | Vì sao |
+|---|---|---|---|
+| Dùng lâu dài (nên dùng) | `SPC-Tracker-Setup.exe` | 6 tháng | Có biểu tượng trên màn hình. Cài bản mới là thay bản cũ, không mở nhầm bản còn lỗi đã sửa. Gỡ được như phần mềm bình thường |
+| Muốn thử nhanh | `SPC-Tracker-1file.html` | 66 ngày | Bấm đúp là mở. Không khuyến nghị dùng lâu dài vì file hay bị chép qua nhiều máy, dễ còn mở bản cũ |
+| Dùng ở nhà máy, cần IT duyệt | `SPC-Tracker-Offline.html` | 6 tháng | IT lo nhất là số liệu đi ra ngoài: bản này bị trình duyệt chặn mọi kết nối mạng |
+| Muốn chép qua USB, có kèm hướng dẫn | `SPC-Tracker.zip` | 66 ngày | Giải nén là chạy |
 
 ![Giao diện app: thanh biểu tượng ở trên, số liệu bên trái, báo cáo năng lực bên phải](anh/01-giao-dien.png)
 
@@ -53,8 +53,10 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 | Kiểm lại lần hai, số liệu khác và đáp số từ SciPy? | **27.489** giá trị trên 6.468 bảng mới, lệch 1, ở số lẻ thứ ba, do app cố ý làm tròn xuống khi Cpk sát ngưỡng (I-MR, Xbar-R, Cpk, t-test, ANOVA, Levene, Bartlett, Mann-Whitney, hồi quy, tương quan, Weibull, khi bình phương) |
 | Các chỉ số có mâu thuẫn nhau không? | 16 ràng buộc, **5.952** lượt kiểm, vi phạm 0. Ví dụ Cpk ≤ Cp, GRR² = EV² + AV², p < 0,05 khi khoảng tin cậy không chứa 0 |
 | Số liệu không chuẩn: Pp/Ppk theo phân vị có đúng không? | So với SciPy trên 248 bảng, trong đó 216 bảng không chuẩn: lệch 0 |
-| Cố làm app vỡ thì sao? | 181 mục × 13 bảng xấu và 12 giá trị lạ ở mỗi ô nhập: sửa hết các chỗ hiện số vô nghĩa. Còn 2 mục vẽ hàm số chậm 4–10 giây khi gõ dải rất rộng (từ 99.999) |
+| Cố làm app vỡ thì sao? | 181 mục × 13 bảng xấu và 12 giá trị lạ ở mỗi ô nhập: sửa hết các chỗ hiện số vô nghĩa |
 | Giao diện có dùng được không? | **238/238** việc của người dùng giả lập |
+
+**Kiểm chéo với 6 AI khác (02/01/2027):** 1.000 bảng, 20 loại phân tích. ChatGPT, Gemini, DeepSeek, Qwen, Grok, Mistral tự viết mã tính, không được xem đáp số của app. Trong 65 chỉ số so được, chỉ số nào cũng có ít nhất 1 AI ra đúng như app trên đủ 50 bảng, 61 chỉ số có từ 3 AI trở lên. Chỗ lệch nào cũng đã tìm ra nguyên nhân, không chỗ nào do app tính sai. Mã của vài AI phải sửa lỗi đọc dữ liệu mới chạy được. Đợt này mới kiểm 20 trong 181 loại.
 
 **Về ISO/TR 11462-3:** đây là bộ số liệu quốc tế để kiểm phần mềm SPC, hãng Q-DAS (qs-STAT) cũng dùng để tự kiểm. So giới hạn kiểm soát Xbar-S, Xbar-R, I-MR, chỉ số Pp/Ppk và tín hiệu bất thường. Hai mục lệch là cùng một điểm (nhóm 39, bộ 4): trung bình nhóm cao hơn UCL nên app báo vượt trên, giống kết quả của qs-STAT, còn bảng tham chiếu bản mình có lại xếp vào vượt dưới. Đáp số lấy từ tài liệu kiểm số do Hexagon Q-DAS công bố. Đây là **tự kiểm, không phải chứng chỉ**; ISO không cấp chứng chỉ theo tài liệu này. Chưa so biểu đồ trung vị và các phân bố không chuẩn.
 
@@ -63,7 +65,17 @@ Trước khi tin số đo, kỹ sư kiểm cây thước. Trước khi tin "test
 **Còn yếu:** ở các hàm ngoài 12 hàm cốt lõi (Weibull, đọc file, xuất code Python...), bộ kiểm bắt 256/285 lỗi cố ý (90%), báo oan 0/150. Đề kiểm và bộ kiểm cùng do một AI viết, chưa có bên thứ ba soát.
 
 ## 🆕 Có gì mới
-**Bản 1.2.3 (02/01/2027), đang phát hành:**
+**Bản 1.3.0 (02/01/2027), đang phát hành:**
+- **Thêm 4 thứ tiếng và chế độ EN+VI:** Đức, Pháp, Tây Ban Nha, Trung Quốc. EN+VI hiện tiếng Việt là chính, tiếng Anh nhỏ đi kèm. Đổi ở ô nhỏ góc trên bên phải; báo cáo và file xuất đổi theo. Bốn thứ tiếng mới do AI dịch, chưa có người bản ngữ đọc lại, thấy chữ nào sai thì nhắn mình.
+- **Nên dùng bản cài:** mỗi bản 6 tháng. Bản web và portable để dùng thử, mỗi bản 66 ngày. Trên bản web, bấm **Vì sao?** ở đầu trang để xem lý do.
+- Ô ngôn ngữ ghi đúng thứ tiếng đang hiện. Cảm ơn **Đức** đã chỉ ra.
+- Vẽ hàm số với khoảng quá rộng: trước đây đứng 4 đến 9 giây và có thể vẽ sai mà không báo. Nay nhanh và có nhắc.
+- Bấm lưu hai ảnh liền nhau không còn hỏng ảnh.
+- **Bản Offline không nhớ số liệu lần trước**, trừ khi bạn tự bật. Lý do: trên cùng máy, một file HTML khác mở bằng Chrome có thể đọc được bảng mà app đang nhớ. Các bản còn lại vẫn nhớ như cũ; số liệu mật hoặc máy dùng chung thì nên tắt ô này.
+- File Excel khai báo vùng dữ liệu quá lớn không còn làm app treo.
+- Cách tính không đổi: 1.000 bảng chạy qua bản 1.2.3 và 1.3.0 ra kết quả giống hệt.
+
+**Bản 1.2.3 (02/01/2027):**
 - Sửa lỗi trên điện thoại: xem một số báo cáo rồi đổi sang bản đồ nhiệt, đường mức hoặc ma trận tương quan thì hình bị trắng. Cách tính không đổi.
 
 **Bản 1.2.2 (01/01/2027):**
@@ -115,6 +127,7 @@ Tên ghi theo nick Facebook. Muốn đổi hoặc bỏ tên, nhắn mình là s�
 | **LÒ AI** | Chỉ ra chuyện nhận dòng tiêu đề của file máy đo, từ đó tìm ra lỗi vẽ nhầm cột | 1.1.3 |
 | **Người dùng giấu tên** | Chia sẻ góc nhìn chung về bảo mật IT: người dùng cá nhân và nhà máy cần hai cách phát hành khác nhau. Nhờ vậy có bản Offline và trang dành cho IT. Nhắc rằng phần mềm chuyên dụng có logic riêng nên số có thể lệch, từ đó báo cáo Cpk ghi rõ phân bố và cách tính | 1.2, 1.2.1 |
 | **Quốc Toản** | File lỗi thì phải xoá kết quả cũ; báo cáo xuất ra cần có giờ tính, phiên bản app, cách tính σ | 1.1.2, 1.2 |
+| **Đức** | Chỉ ra nút ngôn ngữ ghi một đằng, màn hình hiện một nẻo | 1.3.0 |
 
 ### Người làm và các AI cùng làm
 | Ai | Phần việc |
